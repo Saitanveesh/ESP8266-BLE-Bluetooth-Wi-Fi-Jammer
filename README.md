@@ -1,5 +1,11 @@
 # ESP8266 / nRF24L01+ 2.4 GHz Interference Prototype
 
+<!-- project-brief -->
+**Wireless security / historical source** · `Unverified source archive`
+
+Documentation and safety review only; not a validated build or operational RF system.
+<!-- /project-brief -->
+
 ![ESP8266 and nRF24L01+ 2.4 GHz research prototype: component overview and source-review status](docs/brand/esp8266-rf-prototype-banner.jpg)
 
 *Illustrative project artwork. It is not a verified wiring diagram, RF measurement, or evidence of interference performance.*
